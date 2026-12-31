@@ -1,6 +1,6 @@
 # Abecedo — Ochrana súkromia / Privacy Policy
 
-Platné od 8. novembra 2026 · Effective 8 November 2026
+Platné od 1. januára 2027 · Effective 1 January 2027
 
 The Slovak version below is the one shown in the app (Nastavenia → Súkromie). The English
 version is a translation of the same text; where the two differ, the Slovak one governs.
@@ -25,6 +25,9 @@ tomas@redwixoft.sk.
   v Keychaine). Slúži len na to, aby ťa hra po reštarte poznala ako
   toho istého hráča.
 - Odtlačok prihlasovacieho tokenu. Samotný token na serveri uložený nie je.
+- Ak si pridáš prihlásenie (nie je povinné): e-mail a odtlačok hesla, alebo identifikátor tvojho
+  účtu Google či Apple. E-mail iné hráčky nevidia a slúži len na prihlásenie a obnovenie hesla.
+  Od Google ani Apple si meno, e-mail ani fotku neukladáme.
 - Výsledky hier (slova dňa aj týždennej výzvy): dátum, počet tipov, čas, či si vyhrala alebo
   sa vzdala, či šlo o hru z archívu, kedy ti bolo slovo vydané a pri slove dňa aj prvé slovo,
   ktorým si hru začala. Z prvých slov
@@ -34,7 +37,8 @@ tomas@redwixoft.sk.
   žolíky, písmená, na ktoré sa začínali tvoje tipy (pre úspech Full Alphabet), a dátumy
   posledných hier.
 - Slová, ktoré si navrhla do slovníka, a poznámka z ich posúdenia.
-- Odtlačok prenosového kódu a čas jeho platnosti, kým je nejaký vytvorený.
+- Odtlačok prenosového kódu alebo kódu na obnovenie hesla a čas jeho platnosti, kým je nejaký
+  vytvorený.
 
 ### Čo zostáva len v telefóne
 
@@ -49,7 +53,8 @@ zmazaný nie je — postup je nižšie.
 
 ### Čo nezbierame
 
-Nepýtame si e-mail, telefónne číslo, meno, adresu ani dátum narodenia. Aplikácia nečíta
+Nepýtame si telefónne číslo, meno, adresu ani dátum narodenia. E-mail potrebujeme, len ak si
+zvolíš prihlásenie e-mailom a heslom, a reklamu naň neposielame. Aplikácia nečíta
 polohu, kontakty, fotky ani kalendár. Nie sú v nej reklamy ani žiadne analytické či sledovacie
 nástroje a tvoje údaje nikomu nepredávame.
 
@@ -76,17 +81,19 @@ rebríček použiteľný (čl. 6 ods. 1 písm. f GDPR).
 Server aj databázu prevádzkujeme na platforme Railway, ktorá pre nás vystupuje ako
 sprostredkovateľ. Podľa regiónu, v ktorom služba beží, môžu byť údaje spracúvané aj mimo
 Európskeho hospodárskeho priestoru; vtedy sa prenos opiera o štandardné zmluvné doložky
-Európskej komisie. Aplikáciu distribuujú Google Play a App Store, ktoré majú vlastné pravidlá
+Európskej komisie. E-mail s kódom na obnovenie hesla odosielame cez Websupport. Keď sa
+prihlasuješ cez Google alebo Apple, dozvedia sa, že používaš Abecedo. Aplikáciu distribuujú Google Play a App Store, ktoré majú vlastné pravidlá
 ochrany súkromia.
 
 ### Ako dlho ich držíme
 
-Kým existuje účet. Prenosový kód zaniká po pätnástich minútach alebo v okamihu, keď ho
+Kým existuje účet. Prenosový kód prestane platiť po pätnástich minútach a kód na obnovenie hesla
+po tridsiatich, alebo v okamihu, keď ho
 použiješ — podľa toho, čo nastane skôr.
 
 ### Zmazanie účtu
 
-V Nastaveniach je tlačidlo Zmazať účet. Okamžite a natrvalo zmaže prezývku, výsledky,
+V Nastaveniach je tlačidlo Zmazať účet. Okamžite a natrvalo zmaže prezývku, prihlásenie, výsledky,
 korunky, úspechy aj návrhy slov zo servera a údaje hry z telefónu. Ak už aplikáciu nemáš,
 napíš na tomas@redwixoft.sk s prezývkou a účet zmažeme najneskôr do 30 dní. Podrobný postup:
 https://www.redwixoft.sk/abecedo-delete-account.html
@@ -105,7 +112,7 @@ preto nech to nie je celé meno.
 
 ### Bezpečnosť
 
-So serverom sa komunikuje cez HTTPS. Prihlasovací token aj prenosový kód sú v databáze len
+So serverom sa komunikuje cez HTTPS. Heslo, prihlasovací token aj kódy sú v databáze len
 ako odtlačok, takže sa z nej prihlásiť nedá. Prenosový kód platí krátko a použiť sa dá raz.
 
 ### Zmeny
@@ -133,6 +140,9 @@ tomas@redwixoft.sk.
   Keychain). Its only job is to let the game recognise you as the same
   player after a restart.
 - A hash of your access token. The token itself is not stored on the server.
+- If you add a login (optional): your email address and a hash of your password, or the identifier
+  of your Google or Apple account. Other players never see the email; it is used only to log in and
+  to reset the password. We do not keep your name, email or photo from Google or Apple.
 - Game results (the daily word and the weekly challenge): date, number of guesses, time taken,
   whether you won or gave up, whether it was played from the archive, when the word was issued
   to you, and — for the daily word — the word you opened the game with.
@@ -142,7 +152,8 @@ tomas@redwixoft.sk.
   streak, grace days, the letters your guesses have started with (for the Full Alphabet
   achievement), and the dates of your most recent games.
 - Words you proposed for the dictionary, and the note from reviewing them.
-- A hash of your account transfer code and its expiry, for as long as one is outstanding.
+- A hash of your account transfer code or password reset code and its expiry, for as long as one
+  is outstanding.
 
 ### What stays on the phone only
 
@@ -157,7 +168,8 @@ account on the server — see below for how to do that.
 
 ### What we do not collect
 
-We do not ask for an email address, phone number, name, postal address or date of birth. The
+We do not ask for a phone number, name, postal address or date of birth. We need an email address
+only if you choose to log in with an email and password, and never send advertising to it. The
 app does not read your location, contacts, photos or calendar. It contains no ads and no
 analytics or tracking tools, and we do not sell your data to anyone.
 
@@ -183,18 +195,20 @@ keeping the leaderboard usable (Art. 6(1)(f) GDPR).
 
 The server and database run on Railway, which acts as our processor. Depending on the region
 the service runs in, data may be processed outside the European Economic Area; in that case
-the transfer relies on the European Commission's Standard Contractual Clauses. The app is
+the transfer relies on the European Commission's Standard Contractual Clauses. The password reset email is sent
+through Websupport. When you log in with Google or Apple, they learn that you use Abecedo. The app is
 distributed by Google Play and the App Store, each of which has its own privacy policy.
 
 ### How long we keep it
 
-For as long as the account exists. A transfer code expires after fifteen minutes, or the
+For as long as the account exists. A transfer code expires after fifteen minutes and a
+password reset code after thirty, or the
 moment you use it — whichever comes first.
 
 ### Deleting your account
 
 Settings has a Delete account button (Zmazať účet). It immediately and permanently deletes
-your nickname, results, crowns, achievements and word proposals from the server, and the game
+your nickname, login, results, crowns, achievements and word proposals from the server, and the game
 data from the phone. If you no longer have the app, email tomas@redwixoft.sk with your
 nickname and we will delete the account within 30 days at the latest. Step by step:
 https://www.redwixoft.sk/abecedo-delete-account.html
@@ -213,7 +227,7 @@ public is the nickname — so it should not be a full name.
 
 ### Security
 
-Communication with the server uses HTTPS. The access token and the transfer code are stored
+Communication with the server uses HTTPS. The password, the access token and the codes are stored
 in the database only as hashes, so the database cannot be used to log in. The transfer code is
 short-lived and works once.
 
